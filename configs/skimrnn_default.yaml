@@ -1,0 +1,29 @@
+mode: train
+outputDir: outputs/skimrnn_pytorch
+seed: 42
+
+dataset:
+  sessions:
+    - t12.2022.04.28
+  dataDir:
+    - derived/torchRecords
+  trainSplit: train
+  valSplit: test
+  testSplit: competitionHoldOut
+
+batchSize: 8
+nEpochs: 25
+gradClipValue: 1.0
+numWorkers: 0
+
+model:
+  largeCellSize: 512
+  smallCellSize: 256
+  numLayers: 2
+  dropout: 0.2
+  tau: 1.0
+
+scheduler:
+  type: cosine
+  tMax: 25
+  etaMin: 0.0

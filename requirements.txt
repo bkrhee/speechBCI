@@ -1,0 +1,6 @@
+numpy
+scipy
+torch
+g2p-en
+matplotlib
+omegaconf
